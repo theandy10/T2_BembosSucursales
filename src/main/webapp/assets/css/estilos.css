@@ -1,0 +1,272 @@
+:root {
+    --bembos-rojo: #d71920;
+    --bembos-rojo-oscuro: #a80f15;
+    --bembos-amarillo: #ffc72c;
+    --bembos-amarillo-oscuro: #e8ac00;
+    --bembos-carbon: #171717;
+    --bembos-crema: #f6f2ea;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--bembos-crema);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* ---------- Barra superior ---------- */
+.bembos-navbar {
+    background: linear-gradient(90deg, var(--bembos-rojo-oscuro), var(--bembos-rojo));
+}
+
+.logo-bembos {
+    font-size: 1.65rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    color: #ffffff;
+    line-height: 1;
+}
+
+.logo-punto {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--bembos-amarillo);
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* ---------- Cabecera ---------- */
+.hero-bembos {
+    background:
+        radial-gradient(circle at 88% 20%, rgba(215, 25, 32, 0.55), transparent 45%),
+        radial-gradient(circle at 12% 120%, rgba(255, 199, 44, 0.18), transparent 40%),
+        var(--bembos-carbon);
+    color: #ffffff;
+    padding: 2.2rem 0 2.4rem;
+    border-bottom: 4px solid var(--bembos-amarillo);
+}
+
+.hero-etiqueta {
+    color: var(--bembos-amarillo);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.hero-titulo {
+    font-size: clamp(1.6rem, 2.6vw, 2.3rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.hero-texto {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.hero-stat {
+    min-width: 96px;
+    padding: 0.55rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 0.75rem;
+    background: rgba(255, 255, 255, 0.07);
+    text-align: center;
+    backdrop-filter: blur(4px);
+}
+
+.hero-stat-numero {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--bembos-amarillo);
+}
+
+.hero-stat-texto {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.66);
+}
+
+/* ---------- Tarjetas ---------- */
+.card {
+    border-radius: 1rem;
+}
+
+.card-header-bembos {
+    background: linear-gradient(120deg, var(--bembos-rojo-oscuro), var(--bembos-rojo));
+    color: #ffffff;
+    border-radius: 1rem 1rem 0 0 !important;
+    padding: 1.1rem 1.5rem;
+}
+
+.form-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #3c3c3c;
+    margin-bottom: 0.3rem;
+}
+
+.form-control,
+.form-select {
+    border-color: #dcd6cc;
+    padding: 0.5rem 0.7rem;
+    font-size: 0.9rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--bembos-rojo);
+    box-shadow: 0 0 0 0.2rem rgba(215, 25, 32, 0.14);
+}
+
+/* ---------- Botones ---------- */
+.btn-bembos {
+    background-color: var(--bembos-amarillo);
+    border-color: var(--bembos-amarillo);
+    color: var(--bembos-carbon);
+    font-weight: 700;
+}
+
+.btn-bembos:hover,
+.btn-bembos:focus {
+    background-color: var(--bembos-amarillo-oscuro);
+    border-color: var(--bembos-amarillo-oscuro);
+    color: var(--bembos-carbon);
+}
+
+.btn-outline-dark:hover {
+    background-color: var(--bembos-carbon);
+}
+
+/* ---------- Fecha del sistema ---------- */
+.fecha-sistema {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.7rem 0.9rem;
+    background: #fdf6e3;
+    border: 1px dashed #e4c465;
+    border-radius: 0.65rem;
+}
+
+.fecha-sistema-icono {
+    font-size: 1.2rem;
+}
+
+.fecha-sistema-etiqueta {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: #8a6d13;
+}
+
+.fecha-sistema-valor {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #4c3a06;
+}
+
+/* ---------- Tabla ---------- */
+.tabla-sucursales {
+    table-layout: fixed;
+    width: 100%;
+    min-width: 760px;
+    font-size: 0.8rem;
+}
+
+.tabla-sucursales > :not(caption) > * > * {
+    padding: 0.6rem 0.55rem;
+}
+
+.tabla-sucursales thead th {
+    font-size: 0.66rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #7a7369;
+    background-color: #fbf8f3;
+    border-bottom: 1px solid #eee7dc;
+    white-space: nowrap;
+}
+
+.tabla-sucursales th:nth-child(1) { width: 5%; }
+.tabla-sucursales th:nth-child(2) { width: 25%; }
+.tabla-sucursales th:nth-child(3) { width: 17%; }
+.tabla-sucursales th:nth-child(4) { width: 10%; }
+.tabla-sucursales th:nth-child(5) { width: 19%; }
+.tabla-sucursales th:nth-child(6) { width: 9%; }
+.tabla-sucursales th:nth-child(7) { width: 6%; }
+
+.tabla-sucursales td {
+    vertical-align: middle;
+}
+
+.tabla-sucursales .celda-principal {
+    font-weight: 600;
+    color: #242424;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tabla-sucursales .celda-secundaria {
+    font-size: 0.7rem;
+    color: #8a8378;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tabla-sucursales tbody tr:hover {
+    background-color: #fffaf0;
+}
+
+/* ---------- Estado ---------- */
+.badge-estado {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 0.38em 0.65em;
+    border-radius: 999px;
+}
+
+.badge-abierto {
+    background-color: #e3f6e8;
+    color: #1c7c3a;
+}
+
+.badge-cerrado {
+    background-color: #f7e3e3;
+    color: #9b1c1c;
+}
+
+/* ---------- Modal ---------- */
+.modal-header-bembos {
+    background: linear-gradient(120deg, var(--bembos-rojo-oscuro), var(--bembos-rojo));
+}
+
+.modal-body dt {
+    font-weight: 600;
+    color: #5b554c;
+    font-size: 0.85rem;
+}
+
+.modal-body dd {
+    font-size: 0.9rem;
+    color: #242424;
+    margin-bottom: 0.55rem;
+}
+
+@media (max-width: 575.98px) {
+    main {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+    }
+
+    .hero-bembos {
+        padding: 1.5rem 0;
+    }
+}
